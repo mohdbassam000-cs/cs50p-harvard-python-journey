@@ -8,6 +8,8 @@ This repository tracks my progress in Harvard's CS50's Introduction to Programmi
 
 ## Progress
 
+**Current progress: 2 of 10 weeks complete.**
+
 ### Week 0 — Functions and Variables ✅
 - [x] Indoor Voice
 - [x] Playback Speed
@@ -17,17 +19,17 @@ This repository tracks my progress in Harvard's CS50's Introduction to Programmi
 
 **Concepts learned:** input and output, variables, string methods, arithmetic, functions, return values, and type conversion.
 
-### Week 1 — Conditionals 🟡 In progress
+### Week 1 — Conditionals ✅
 - [x] Deep Thought
 - [x] Home Federal Savings Bank
 - [x] File Extensions
 - [x] Math Interpreter
-- [ ] Meal Time — manual tests passed; final check and submission pending
+- [x] Meal Time
 
 **Concepts learned:** if, elif and else, comparisons, string matching, splitting strings, and converting time into decimal hours.
 
 ### Upcoming
-- [ ] Week 2 — Loops
+- [ ] Week 2 — Loops 🟡 Next
 - [ ] Week 3 — Exceptions
 - [ ] Week 4 — Libraries
 - [ ] Week 5 — Unit Tests
